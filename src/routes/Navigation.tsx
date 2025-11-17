@@ -2,7 +2,7 @@ import { BrowserRouter, Navigate } from "react-router-dom";
 import { Routes, Route, NavLink } from "react-router-dom";
 
 import logo from "../logo.svg";
-import ShoppingPage from "../02-components-patterns/pages/ShoppingPage";
+import { ShoppingPage } from "../02-components-patterns/pages/ShoppingPage";
 
 
 const Navigation = () => {
