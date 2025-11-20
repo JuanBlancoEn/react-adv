@@ -22,7 +22,7 @@ export const FormikYupPage = () => {
                             .required('Requerido'),
             email: Yup.string()
                             .nullable()
-                            .email('Ec correo no tiene un formato valido')
+                            .email('El correo no tiene un formato valido')
                             .required('Requerido')
         })
     });
